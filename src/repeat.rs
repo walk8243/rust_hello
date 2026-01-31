@@ -22,5 +22,4 @@ pub fn main() {
     }
 
     println!("▲▲▲ 繰り返し ▲▲▲");
-    println!("");
 }

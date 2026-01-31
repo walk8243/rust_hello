@@ -1,5 +1,5 @@
 pub fn main() {
-	println!("▼▼▼ 変数 ▼▼▼");
+    println!("▼▼▼ 変数 ▼▼▼");
 
     // 普通の変数（不変）
     let port = 8080;
@@ -15,5 +15,4 @@ pub fn main() {
     println!("リクエスト数(更新): {}", request_count);
 
     println!("▲▲▲ 変数 ▲▲▲");
-    println!("");
 }

@@ -1,5 +1,5 @@
 pub fn main() {
-	println!("▼▼▼ 分岐 ▼▼▼");
+    println!("▼▼▼ 分岐 ▼▼▼");
 
     let status_code = 404;
 
@@ -11,7 +11,7 @@ pub fn main() {
         println!("その他のエラー");
     }
 
-	match status_code {
+    match status_code {
         200 => println!("OK"),
         404 => println!("Not Found"),
         500 => println!("Internal Server Error"),
@@ -19,5 +19,4 @@ pub fn main() {
     }
 
     println!("▲▲▲ 分岐 ▲▲▲");
-    println!("");
 }
