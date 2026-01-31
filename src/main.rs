@@ -1,3 +1,13 @@
+mod variable;
+mod types;
+mod branch;
+mod repeat;
+mod array;
+
 fn main() {
-    println!("Hello, world!");
+    variable::main();
+    types::main();
+    branch::main();
+    repeat::main();
+    array::main();
 }
